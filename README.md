@@ -16,6 +16,7 @@ STEP-4: Else subtract the key from the plain text.
 STEP-5: Display the cipher text obtained above.
 
 ## PROGRAM:
+''''
 #include<stdio.h> 
 #include<string.h> 
 #include<ctype.h>  
@@ -64,7 +65,7 @@ printf("%c", plain[i]);
 } 
 plain[length] = '\0'; // Null-terminate the plain text string return
 }
-
+''''
 ## OUTPUT:
 <img width="655" height="307" alt="image" src="https://github.com/user-attachments/assets/c989ba09-742f-4188-ad98-8644a7069a46" />
 

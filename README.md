@@ -1,4 +1,4 @@
-<img width="655" height="308" alt="image" src="https://github.com/user-attachments/assets/32badaef-3dd4-4f8f-9df4-34225e87d7da" /># EX. NO: 1(A) : IMPLEMENTATION OF CAESAR CIPHER
+# EX. NO: 1(A) : IMPLEMENTATION OF CAESAR CIPHER
 
 ## AIM:
 To implement the simple substitution technique named Caesar cipher using C language.
